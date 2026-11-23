@@ -7,6 +7,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: Metal1.019
+    second: {fileID: 2100000, guid: 271055f31395d56c6a2009374e4b9f17, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: Metal1.026
     second: {fileID: 2100000, guid: 9c5ed9ae7cdc9d83caac53baa040f5a4, type: 2}
   - first:
@@ -18,6 +23,11 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: Tiles1
+    second: {fileID: 2100000, guid: ad0295b4f943e92ed9b3fbcbd5923e05, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tiles1.006
     second: {fileID: 2100000, guid: ad0295b4f943e92ed9b3fbcbd5923e05, type: 2}
   - first:
       type: UnityEngine:Material
