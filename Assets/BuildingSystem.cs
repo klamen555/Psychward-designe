@@ -155,7 +155,11 @@ public class BuildingSystem : MonoBehaviour
             preview.transform.rotation
         );
 
-        FindFirstObjectByType<PlSpawnManager>().RegisterBuilding(placedBuilding);
+        PlSpawnManager spawnManager = FindFirstObjectByType<PlSpawnManager>();
+        if (spawnManager != null)
+            spawnManager.RegisterBuilding(placedBuilding);
+        else
+            Debug.LogWarning("No PlSpawnManager in the scene - building was not registered as a spawn point.");
 
 
 

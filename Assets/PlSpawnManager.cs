@@ -15,8 +15,8 @@ public class PlSpawnManager : MonoBehaviour
     {
         string buildingName = building.name.Replace("(Clone)", "").Trim();
 
-        if (buildingName == cell1Prefab.name ||
-            buildingName == cell2Prefab.name)
+        if ((cell1Prefab != null && buildingName == cell1Prefab.name) ||
+            (cell2Prefab != null && buildingName == cell2Prefab.name))
         {
             spawnBuildings.Add(building.transform);
 
